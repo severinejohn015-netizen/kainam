@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Kainam Rhotia Secondary School</title>
+        <style>
+            /* RESET ANND BASIC STYLES */
+            *
+            {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            
+            body
+    {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: chartreuse;
+    }
+
+    .container
+    {
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+    /* HEADER */
+    .header
+    {
+        background-color: #1a5f7a;
+        color: white;
+        padding: 15px 0;
+        border-bottom: 5px solid #ffc107;
+    }
+    .head-content
+    {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    }
+
+    .logo
+    {
+        display: flex;
+        align-items: center;
+        gap: 15;
+    }
+     
+    .log-icon
+    {
+    width: 60px;
+    height: 60px; 
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a5f7a;
+    font-size : 24px;
+    font-weight: bold;
+    }
+    
+
+    .school-info h1
+    {
+        font-size: 24px;
+        opacity: 0.9;
+    }
+      .school-info p
+      {
+        font-size: 14px;
+        opacity: 0.9;
+      }
+
+      /* NAVIGATION */
+      .main-n
+      {
+        background-color: #2d8bb6;
+      }
+      .nav-list
+    {
+        flex:1;
+        text-align: center;
+    }
+    .nav-list a
+    {
+        display: block;
+        color: white;
+        text-decoration-color: none;
+        pad: 15px 10px;
+        font-weight: bold;
+        border-right: 1px solid rgba(255,255,255,0.1);
+        transition: background 0.3s;
+    }
+    .nav-list a:hover
+    {
+        background-color: #1a5f7a;
+    }
+    .nav-list li:last-child a
+    {
+        border-right: none;
+    }
+    /*HERO SECTION */
+    .hero
+    {
+        background: linear-gradient(rgba(26,95,122,0.8),rgba(26,95,122,0.9));
+        color: white;
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .hero h2
+    {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .hero p 
+    {
+        font-size: 18px;
+        max-width: 800px;
+        margin: auto 30px;
+    }
+    /* BUTTON */
+    .button
+    {
+        display: inline-block;
+        background-color: #1a5f7a;
+        color: #333;
+        padding: 12px 30px;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 5px;
+        border: 2px solid #ffc107;
+        transition: all 0.3;
+    }
+
+    .button:hover
+    {
+        background-color: transparent;
+        color: #ffc107;
+    }
+
+    /* SECTIONS */
+    .section
+    {
+    padding: 50px 0; 
+    }
+
+    .section-title
+    {
+    text-align: center;
+    color: #1a5f7a;
+    margin-bottom: 40px;
+    font-size: 28px;
+    position: relative;
+    }
+
+    .section-title::after
+    {
+        content: normal;
+        display: block;
+        width: 100px;
+        height: 4px;
+        background-color: #ffc107;
+        margin: 10px auto;
+    }
+
+    /*ABOUT SECTION */
+    .about-content
+    {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    .about-text
+    {
+     flex: 1;
+    min-width: 300px;  
+    }
+
+    .about-image
+    {
+        flex: 1;
+        min-width: 300px;
+        height: 300px;
+        background-color: #e9ecef;
+        border: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        justify-self: center;
+        color: #1a5f7a;
+        font-size: 100px;
+
+    }
+
+    /* FETURES */
+    .fetures-grid
+    {
+        display: white;
+        grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+        gap: 30px;
+        margin: 30px;
+    }
+
+    .feature-icon
+    {
+        font-size: 40px;
+        color: #1a5f7a;
+        margin-bottom: 20px;
+    }
+
+    .feature-card h3
+    {
+        color: #1a5f7a;
+        margin: 15px;
+        font-size: 20px;
+    }
+
+    /* ACADEMICS */
+    .academic-list
+    {
+        background: white;
+        border-radius: 10px;
+        padding: 30px;
+        box-shadow: 0 5x 15xrgba(0,0,0,0.1);
+        max-width:800px;
+        margin:0 auto;
+    }
+
+    .academic-list ul 
+    {
+        list-style-position:inside ;
+        columns: 2;
+    }
+
+    .academic-list li
+    {
+        margin-bottom: 15px;
+        padding: 10px;
+        color: #1a5f7a;
+    }
+
+    /* STAFF SECTION */
+    .staff-grid
+    {
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(250px1fr));
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .staff-card
+    
+    {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px rgb(0,0,0 0.1);
+        text-align: center;
+    }
+
+    .staff-photo
+    {
+        height: 200px;
+        background-color: #e9ecef;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #1a5f7a;
+        font-size: 80px;
+    }
+
+    .staff-info
+    {
+        padding: 20px;
+    }
+
+    .staff-info h4
+    {
+        color: #1a5f7a;
+        margin-bottom: 5px;
+    }
+
+    
+    /* CONTACT SECTION */
+    .contact-grid
+    {
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+        gap: 30px;
+    }
+    
+    .contact-info
+    {
+        background: white;
+        border-radius: 10px;
+        padding: 30px;
+        box-shadow: 0 5px rgba(0,0,0,0.1);
+    }
+
+    .contact-item
+    {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .conntact-icon
+    {
+        width: 50px;
+        height: 50px;
+        background-color:#1a5f7a ;
+        color: white;
+        border-radius: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 15px;
+        font-size: 20px;
+    }
+
+    .map-placeholder
+    {
+        background-color: #e9ecef;
+        border-radius: 10px;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #1a5f7a;
+        font-size: 24px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    /* FOOTER */
+    .footer
+    {
+        border: #1a5f7a;
+        color: white;
+        padding: 40px 0 20px;
+        margin: 50px;
+    }
+
+    .footer-content
+    {
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(250px, 1fr));
+        gap: 30px;
+        margin-bottom: 30px;
+    }
+
+    .footer-section h3
+    {
+        margin-bottom: 20px;
+        color: #ffc107;
+        font-size: 20px;
+    }
+
+    .footer-section ul
+    {
+        list-style: none;
+    }
+    .footer-section ul li
+    {
+        margin-bottom: 10px;
+    }
+
+    .footer-section a
+    {
+        color: white;
+        text-decoration: none;
+    }
+     
+    .footer-section a:hover
+    {
+        color: #ffc107;
+    }
+
+    .copyright
+    {
+        text-align: center;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        font-size: 14px;
+    }
+
+    /*RESPONSIVE DESIGN */
+    @media(max-width: 768px)
+    {
+        .header-content
+        {
+    flex-direction: column;
+    margin-bottom: 15px;
+        }
+        .logo
+        {
+            justify-content: center;
+            margin-top: 15px;
+        }
+        .nav-list
+        {
+            flex-direction: column;
+        }
+        .nav-list a 
+        {
+            border-right: none;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .about-content
+        {
+            flex-direction: column;
+        }
+        .academic-list ul 
+        {
+            columns: 1;
+        }
+        .hero  h2 
+        {
+            font-size: 24px;
+        }
+        .hero p 
+        {
+            font-size: 16px;
+        }
+    }
+@media(max-width: 480px)
+{
+    .section
+    {
+        padding: 30px;
+    }
+    .feature-card,.staff-card,.contact-info 
+    {
+padding: 30px 0;
+    }
+     .section-title
+    {
+        font-size: 24px;
+    }
+
+}
+ </style>
+  </head>
+  <body>
+<!--HEADER-->
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+        <div class="logo">
+            <div class=logo-icon></div>
+            <div "school-info">
+                <h1>Kainam Rhotia Secondary School</h1>
+                <p>Arusha/ tarehe:2008</p>
+            </div>
+            </div>
+            <div "contact-header">
+                <p>phone:+255 742087489</p>
+                <p>Email:info@kainamrhoti.ac.tz</p>
+            </div>
+        </div>
+    </div>
+ </header>
+<!--NAVIGATION-->
+<Nav class="BASIC">
+        <div class="container"> 
+         <ul> 
+            <li><a href="#Home">Home</a></li>
+             <li><a href="#About">About</a></li> 
+               <li><a href="Academic">Academic</a></li>
+              <li><a href="staff">staff</a></li>
+               <li><a href="Contact">Contact</a></li>
+            </ul>
+        </div>
+</Nav> 
+
+<!--HERO SECTION-->
+<section> 
+
+</section class="hero" id="home">
+  <div class="container">
+    <h2>welcome kainam rhotia secondary school</h2>
+     <p>secondary school providing best education and innovation from form I to form IV.We aim at providing innovation and digital good behaviours</p>
+     <a href="#contact" class="button">Apply now</a>
+  </div>
+  <!--ABOUT SECTION-->
+  <section class="section" id="about">
+    <div class="container">
+        <h2 class="section-title">About our school</h2>
+        <div class="about content">
+            <div class="about-text">
+                 <p>kainam rhotia secondary school has starte on 2008 and have been keeping its student in good manne</p>
+                 <p>the school has new blocks,clean toilets,and modernized ground pitc.We provide a good environment of studies to our students</p>
+                 <p>we have a best qualified teachers inn each subject we provide in order to make better performance of our studennts</p>
+                 <p>Apart from from class session we also provide extra learning</p>
+                 <ul>
+                    <li>playing and body exercises</li>
+                    <li>Arts & Crafts</li>
+                    <li>Musics & traditional dances</li>
+                    <li>science & technology</li>
+                 </ul>
+            </div>
+            <div class="about-image">
+            </div>
+
+        </div>
+    </div>
+
+  </section>
+
+  <!--FEATURES SECTION-->
+  <section class="section" style="background-color: #e9ecef;"> 
+    <div class="container">
+        <h2 class="section-title">our categories </h2>
+        <div class="feature grid">
+            <div class="feature-card">
+                <div class="feature-icon">"."</div>
+                <h3>modern equipments</h3>
+                <p>class with black board</p>
+             </div>
+             <div class="feature-card">
+                <div class="feature-icon">''...''</div>
+                <h3>luch food</h3>
+                <p> we provide a nutritious lunch to all tudents</p>
+               
+               </div>
+             <div class="feature-card">
+                <div class="feature-icon">se (4).jpg</div>
+                 <h3>transport means</h3>
+                  <p>the School have buses for taking student to school and back to home</p>
+
+             </div>
+
+        </div>
+
+    </div>
+
+  </section>
+  <!--ACADEMIC SECTION-->
+  <section class="section" id="Academics">
+    <div class="container">
+    <h2 class="section-title">subjects we offer</h2>
+    <div class=" academic-list">
+        <ul>
+            <li>Physics</li>
+            <li>Chemistry</li>   
+             <li>Biology</li> 
+             <li>basic mathemetics</li>
+              <li> English</li>  
+              <li>Kiswahili</li> 
+               <li>History</li>
+               <li>Geography</li>
+               <li>Civics</li>
+               <li>computer</li>
+               <li>musics</li>
+               <li>art and Crafts</li>
+        </ul>
+
+    </div>
+
+    </div>
+
+  </section>
+
+  <!--STAFF SECTION-->
+  <section class="section" id="staff" style="background-color: #e9ecef;">
+    <div class="container">
+        <h2 class="section-title">The Head of Department</h2>
+        <div class="staff-grid">
+            <div class="staff-card">
+              <di class="staff-photo"></di>
+                <div class="staff-info">
+                    <h4>Mrs Juma Mohamed</h4>
+                    <p>School Headmaster</p>
+                    <p>Msters in Education</p>
+                   
+
+                </div>
+
+            </div>
+            <div class="staff-card">
+                <dl class="staff-photo"></dl>
+                <h4>Bi Asha Kambi</h4>
+                <p>The Head </p>
+                <p>Degree In Mathematics</p>
+
+            </div>
+
+        </div>
+        <div class="staff-card">
+            <div class="staff-photo"></div>
+            <div class="staff-info">
+              <h4>Mr Rajabu Simba</h4>
+              <p>sports manager</p>
+              <p>sports teacher</p>
+            </div>
+         </div>
+
+    </div>
+
+  </section>
+
+  <!--CONTACT SECTION-->
+  <section class="section" id="contact">
+    <div class="container">
+        <h2 class="section-title">contact us</h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="contact-item">
+                  <div class="contact-icon">@</div>
+                   <div>
+                    <h4>Eneo</h4>
+                    <p>Karatu, <br>Arusha</p>
+                   </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="conntact-icon">@</div>
+                    <div>
+                        <h4>simu</h4>
+                        <p>+255 742087489, <br>+255 634187489.</p>
+                    </div>
+                 </div>
+                 <div class="contact-item">
+                    <div class="contact-icon">@</div>
+                    <div>
+                        <h4>Barua Pepe</h4>
+                        <p>info@kainamrhotia.ac.tc,<br>admission@kainamrhotia.ac.tz</p>
+                    </div>
+
+                 </div>
+
+                 <div class="contact-icon">
+                    <div class="contact-icon">%</div>
+                    <div>
+                        <h4>work time</h4>
+                        <p>jumatatu-ijumaa, <br>7:30 asubuhi-4:00 jioni</p>
+                    </div>
+
+                </div>
+            
+            </div>
+            <div class="map-placeholder">
+                ramani ya eneo la shule, </div>
+
+        </div>
+
+    </div>
+
+  </section>
+
+  <!--FOOTER-->
+  <footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>kainam Rhotia Secondary school</h3>
+                <p>the best secondary school aiming at providing best digital education with innovation</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>important parts</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#academics">Academic</a></li>
+                    <li><a href="staff"></a>Staff</li>
+                
+                </ul>
+
+            </div>
+            <div class="footer-section">
+                <h3>contact</h3>
+               <p>Karatu</p>
+               <p>Arusha,Tanzania</p>
+               <p>Email:info@kainamrhotia.ac.tz</p>
+               <p>+255 742087489</p>
+            </div>
+
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Kainam Rhotia Secondary school.All right are being protected</p>
+            <p>The website is developed by technology member of school</p>
+
+        </div>
+
+    </div>
+  </footer>
+
+  </body>
+</html>
